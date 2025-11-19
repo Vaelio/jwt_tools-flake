@@ -1,5 +1,5 @@
 {
-  description = "Flake: Objection";
+  description = "Flake: jwt_tool";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=25.05";
